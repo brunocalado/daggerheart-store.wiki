@@ -102,4 +102,5 @@ You can inject new content into the existing standard tabs (e.g., Weapons, Armor
 ---
 
 **📸 Screenshot**
+
 ![Configuration Menu Screenshot](https://github.com/brunocalado/daggerheart-store/blob/main/docs/homebrew.webp?raw=true)
