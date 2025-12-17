@@ -70,3 +70,30 @@ Use the dropdown menu and header buttons to manage different store configuration
 * **Save:** Stores the current configuration (prices, hidden items, active tiers) as a new named profile.
 * **Load:** Instantly applies a saved profile to the store (e.g., "Expensive City", "Goblin Merchant").
 * **Delete:** Removes a profile that is no longer needed.
+
+# 🧪 Homebrew & Custom Content
+
+**🗂️ Custom Shop Tabs**
+You can create a dedicated tab with a custom name and specific content. This is useful for special merchants or unique item categories.
+
+1. Create an **Item Compendium** in your world and populate it with the items you wish to sell.
+2. Open the **Store Configuration** (⚙️) menu.
+3. Navigate to the **Custom Compendiums** section.
+4. Locate the **Custom Tab Compendiums** setting and select the compendium you created.
+
+The items will now be listed in your new custom tab within the shop interface.
+
+---
+
+**🧩 Extending Default Tabs**
+You can inject new content into the existing standard tabs (e.g., Weapons, Armor) without replacing the core content.
+
+1. Create an **Item Compendium** and populate it with your custom items.
+2. Open the **Store Configuration** (⚙️) menu and go to **Custom Compendiums**.
+3. Add one or more compendiums to the list.
+4. Select the **Target Tab** where the items from that compendium should appear.
+
+---
+
+**📸 Screenshot**
+![Configuration Menu Screenshot](link-to-your-screenshot.png)
