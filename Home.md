@@ -80,6 +80,7 @@ Use the dropdown menu and header buttons to manage different store configuration
 # 🧪 Homebrew & Custom Content
 
 **🗂️ Custom Shop Tabs**
+
 You can create a dedicated tab with a custom name and specific content. This is useful for special merchants or unique item categories.
 
 1. Create an **Item Compendium** in your world and populate it with the items you wish to sell.
@@ -92,6 +93,7 @@ The items will now be listed in your new custom tab within the shop interface.
 ---
 
 **🧩 Extending Default Tabs**
+
 You can inject new content into the existing standard tabs (e.g., Weapons, Armor) without replacing the core content.
 
 1. Create an **Item Compendium** and populate it with your custom items.
