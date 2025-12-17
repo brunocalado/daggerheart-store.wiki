@@ -62,3 +62,11 @@ To access advanced settings, click the gear button (⚙️) located in the top-r
 
 **Custom Content**
 * **Custom Compendiums:** Configure the Custom Tab settings or merge items from external compendiums directly into the standard store categories.
+
+# 📁 Profiles (Presets)
+
+Use the dropdown menu and header buttons to manage different store configurations:
+
+* **Save:** Stores the current configuration (prices, hidden items, active tiers) as a new named profile.
+* **Load:** Instantly applies a saved profile to the store (e.g., "Expensive City", "Goblin Merchant").
+* **Delete:** Removes a profile that is no longer needed.
