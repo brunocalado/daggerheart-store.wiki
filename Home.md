@@ -1,4 +1,4 @@
-# Player Setup: Linking Characters
+# ⚠️ Player Setup: Linking Characters
 
 To perform transactions in the **Daggerheart: Store**, each user must have a linked Actor (type: *character*) assigned to them within Foundry VTT.
 
