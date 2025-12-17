@@ -11,7 +11,7 @@ To perform transactions in the **Daggerheart: Store**, each user must have a lin
 
 > **Note:** Ensure the user has ownership permissions for the selected Actor before linking.
 
-![User Configuration Screen](link-to-your-config-image.png)
+![User Configuration Screen](https://github.com/brunocalado/daggerheart-store/blob/main/docs/config-user.webp?raw=true)
 
 **Verification**
 
@@ -19,13 +19,13 @@ If the setup is done correctly, the **Player List** will display the Username fo
 
 * *Example:* **Player2 [Elara]**
 
-![Updated Player List Example](link-to-your-playerlist-image.png)
+![Updated Player List Example](https://github.com/brunocalado/daggerheart-store/blob/main/docs/player-list.webp?raw=true)
 
 **Troubleshooting**
 
 If a player opens the store without a linked Actor, a **red alert** will appear indicating they cannot make purchases. If you see the error shown below, please repeat the configuration steps above.
 
-![Store Error Alert](link-to-your-error-image.png)
+![Store Error Alert](https://github.com/brunocalado/daggerheart-store/blob/main/docs/user-without-actor.webp?raw=true)
 
 # 🔓 Opening the Store
 
