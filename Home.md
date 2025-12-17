@@ -2,7 +2,7 @@
 
 To perform transactions in the **Daggerheart: Store**, each user must have a linked Actor (type: *character*) assigned to them within Foundry VTT.
 
-## Configuration Steps
+**Configuration Steps**
 
 1. Right-click the player's name in the **Player List** (bottom left corner of the screen).
 2. Select **User Configuration**.
@@ -13,7 +13,7 @@ To perform transactions in the **Daggerheart: Store**, each user must have a lin
 
 ![User Configuration Screen](link-to-your-config-image.png)
 
-## Verification
+**Verification**
 
 If the setup is done correctly, the **Player List** will display the Username followed by the Character Name in brackets.
 
@@ -21,7 +21,7 @@ If the setup is done correctly, the **Player List** will display the Username fo
 
 ![Updated Player List Example](link-to-your-playerlist-image.png)
 
-## Troubleshooting
+**Troubleshooting**
 
 If a player opens the store without a linked Actor, a **red alert** will appear indicating they cannot make purchases. If you see the error shown below, please repeat the configuration steps above.
 
@@ -29,7 +29,7 @@ If a player opens the store without a linked Actor, a **red alert** will appear 
 
 # 🔓 Opening the Store
 
-## Access Methods
+**Access Methods**
 
 There are two ways for GMs and Players to access the store interface:
 
@@ -39,7 +39,7 @@ There are two ways for GMs and Players to access the store interface:
 
 > **Tip:** The GM can create a macro with this command and assign it to players, allowing them to open the store on their own.
 
-## GM Sharing Controls
+**GM Sharing Controls**
 
 When the store window is active, the GM has access to special header buttons to push the interface to other users:
 
@@ -50,15 +50,15 @@ When the store window is active, the GM has access to special header buttons to 
 
 To access advanced settings, click the gear button (⚙️) located in the top-right corner of the store interface.
 
-### General Settings
+**General Settings**
 * **Global Price Multiplier:** Adjusts the base price of all items globally.
 * **Sale Discount:** Sets the percentage deducted from items marked as "on sale."
 * **Sell Ratio:** Defines the resale value percentage players receive when selling items (e.g., 50% of the original cost).
 * **Party Actor:** Links a Party Sheet to allow the use of shared funds for transactions.
 
-### Inventory Controls
+**Inventory Controls**
 * **Categories:** Toggle the visibility of entire item categories (e.g., hide "Guns" or "Wheelchairs").
 * **Tiers:** Restrict available Tiers within specific categories (e.g., limit a small village shop to only sell Tier 1 items).
 
-### Custom Content
+**Custom Content**
 * **Custom Compendiums:** Configure the Custom Tab settings or merge items from external compendiums directly into the standard store categories.
