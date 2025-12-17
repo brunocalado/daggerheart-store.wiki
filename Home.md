@@ -45,3 +45,20 @@ When the store window is active, the GM has access to special header buttons to 
 
 * **🌍 Show to Everyone:** Opens the store window for all connected players immediately.
 * **👤 Show to Player:** Opens the store window for a specific, selected player only.
+
+# 🛠️ Configuration (GM)
+
+To access advanced settings, click the gear button (⚙️) located in the top-right corner of the store interface.
+
+### General Settings
+* **Global Price Multiplier:** Adjusts the base price of all items globally.
+* **Sale Discount:** Sets the percentage deducted from items marked as "on sale."
+* **Sell Ratio:** Defines the resale value percentage players receive when selling items (e.g., 50% of the original cost).
+* **Party Actor:** Links a Party Sheet to allow the use of shared funds for transactions.
+
+### Inventory Controls
+* **Categories:** Toggle the visibility of entire item categories (e.g., hide "Guns" or "Wheelchairs").
+* **Tiers:** Restrict available Tiers within specific categories (e.g., limit a small village shop to only sell Tier 1 items).
+
+### Custom Content
+* **Custom Compendiums:** Configure the Custom Tab settings or merge items from external compendiums directly into the standard store categories.
