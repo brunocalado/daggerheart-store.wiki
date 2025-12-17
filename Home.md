@@ -26,3 +26,22 @@ If the setup is done correctly, the **Player List** will display the Username fo
 If a player opens the store without a linked Actor, a **red alert** will appear indicating they cannot make purchases. If you see the error shown below, please repeat the configuration steps above.
 
 ![Store Error Alert](link-to-your-error-image.png)
+
+# 🔓 Opening the Store
+
+## Access Methods
+
+There are two ways for GMs and Players to access the store interface:
+
+1.  **Daggerheart Menu:** Click the **Open Store** button located within the main Daggerheart menu.
+2.  **Macro Command:** Execute the following script macro:
+    `Store.Open()`
+
+> **Tip:** The GM can create a macro with this command and assign it to players, allowing them to open the store on their own.
+
+## GM Sharing Controls
+
+When the store window is active, the GM has access to special header buttons to push the interface to other users:
+
+* **🌍 Show to Everyone:** Opens the store window for all connected players immediately.
+* **👤 Show to Player:** Opens the store window for a specific, selected player only.
