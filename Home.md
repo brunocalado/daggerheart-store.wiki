@@ -33,8 +33,10 @@ If a player opens the store without a linked Actor, a **red alert** will appear 
 
 There are two ways for GMs and Players to access the store interface:
 
-1.  **Daggerheart Menu:** Click the **Open Store** button located within the main Daggerheart menu.
-2.  **Macro Command:** Execute the following script macro:
+*.  **Daggerheart Menu:** Click the **Open Store** button located within the main Daggerheart menu.
+![System Button](https://github.com/brunocalado/daggerheart-store/blob/main/docs/system-button.webp?raw=true)
+
+*.  **Macro Command:** Execute the following script macro:
     `Store.Open()`
 
 > **Tip:** The GM can create a macro with this command and assign it to players, allowing them to open the store on their own.
@@ -63,6 +65,8 @@ To access advanced settings, click the gear button (⚙️) located in the top-r
 **Custom Content**
 * **Custom Compendiums:** Configure the Custom Tab settings or merge items from external compendiums directly into the standard store categories.
 
+![Settings](https://github.com/brunocalado/daggerheart-store/blob/main/docs/settings.webp?raw=true)
+
 # 📁 Profiles (Presets)
 
 Use the dropdown menu and header buttons to manage different store configurations:
@@ -70,6 +74,8 @@ Use the dropdown menu and header buttons to manage different store configuration
 * **Save:** Stores the current configuration (prices, hidden items, active tiers) as a new named profile.
 * **Load:** Instantly applies a saved profile to the store (e.g., "Expensive City", "Goblin Merchant").
 * **Delete:** Removes a profile that is no longer needed.
+
+![alt](https://github.com/brunocalado/daggerheart-store/blob/main/docs/profiles.webp?raw=true)
 
 # 🧪 Homebrew & Custom Content
 
@@ -96,4 +102,4 @@ You can inject new content into the existing standard tabs (e.g., Weapons, Armor
 ---
 
 **📸 Screenshot**
-![Configuration Menu Screenshot](link-to-your-screenshot.png)
+![Configuration Menu Screenshot](https://github.com/brunocalado/daggerheart-store/blob/main/docs/homebrew.webp?raw=true)
