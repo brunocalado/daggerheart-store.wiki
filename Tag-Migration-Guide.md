@@ -133,4 +133,5 @@ Use the **Item Tagger** tool (accessible from the store module UI) to set or upd
 
 **A compendium is stuck unlocked after a failed migration.**  
 → Go to **Settings → Manage Compendium Packs**, find the pack, and toggle the lock icon manually.
-````
+
+
