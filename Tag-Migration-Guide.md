@@ -2,7 +2,7 @@
 
 ## Overview
 
-Starting from this version, the Daggerheart Store module no longer uses inline description tags (`{{{N}}}`, `{{{tierX}}}`, `{{{Header}}}`) to store item metadata. That data is now stored as **item flags** under the `daggerheart-store` namespace.
+Starting from this version 0.3.0, the Daggerheart Store module no longer uses inline description tags (`{{{N}}}`, `{{{tierX}}}`, `{{{Header}}}`) to store item metadata. That data is now stored as **item flags** under the `daggerheart-store` namespace.
 
 If you have items configured with the old tag system — whether in world items, actor inventories, or compendium packs — you must run the migration macro **once** to convert them. The migration:
 
