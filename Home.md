@@ -1,1 +1,1 @@
-**➡️ [docs/WIKI.md](docs/WIKI.md)**
+**➡️ [WIKI.md](https://github.com/brunocalado/daggerheart-store/blob/main/docs/WIKI.md)**
